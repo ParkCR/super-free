@@ -1,6 +1,6 @@
 #!url=https://raw.githubusercontent.com/ParkCR/super-free/main/%E5%B0%8F%E7%81%AB%E7%AE%AD%E8%87%AA%E5%AE%9A%E4%B9%89%E9%85%8D%E7%BD%AE/Module/My_host.sgmodule
 #!name=My_host
-#!desc=最后更新时间 2026-7-01 
+#!desc=最后更新时间 2026-8-09 
 #!author=ParkCR
 
 
@@ -119,26 +119,26 @@ upos-sz-upcdnbd??.bilivideo.com = server:180.76.76.76 // BiliBili upos视频服�
 
 
 # r18.clickme Start
-cdn.clickme.net = 162.159.44.82
-r18.clickme.net = 162.159.44.82
+cdn.clickme.net = 172.64.155.216
+r18.clickme.net = 172.64.155.216
 # 104.26.3.83          r18.clickme.net
 # 172.67.70.135          r18.clickme.net
 # r18.clickme End
 
 
 # Nsfw Start
-www.javbus.com = 162.159.44.82
+www.javbus.com = 172.64.155.216
 v16m.tiktokcdn.com = 23.199.47.149
 tikviewer.com = 172.67.195.106
 javdb.com = 104.21.49.230
-njav.tv = 162.159.44.82
+njav.tv = 172.64.155.216
 www.metarthunter.com = 104.21.57.195
 cdn.metarthunter.com = 156.146.53.32
 www.sehuatang.net = 172.67.146.10
 javfilms.com = 3.223.23.129
 # 104.17.44.119          theporndude.com
-thothub.to = 162.159.44.82
-fyptt.to = 162.159.44.82
+thothub.to = 172.64.155.216
+fyptt.to = 172.64.155.216
 namethatporn.com = 184.154.69.246
 sexinsex.net = 174.127.195.202
 www.taohuazu.com = 172.247.21.147
@@ -147,7 +147,7 @@ freejavbt.com = 172.67.212.251
 solji.kim = 104.26.2.22
 nsfw.xxx = 104.21.233.153
 yande.re = 198.98.54.92
-xslist.org = 162.159.44.82
+xslist.org = 172.64.155.216
 xslist.org = 104.21.77.28
 m1.xslist.org = 172.67.203.226
 civitai.com = 104.18.22.206
@@ -160,28 +160,28 @@ sougouwiki.com = 59.106.195.179
 ytapi.download = 104.26.15.129
 cdn03.ytapi.download = 104.26.15.129
 souka.xyz = 188.114.96.3
-projectjav.com = 162.159.44.82
+projectjav.com = 172.64.155.216
 www.141jav.com = 104.21.235.64
 sukebei.nyaa.si = 198.251.89.38
-sukebeisi.sitescrack.host = 162.159.44.82
+sukebeisi.sitescrack.host = 172.64.155.216
 paipancon.com = 104.21.234.45
 avgle.com = 172.67.180.203
 kisscos.net = 172.67.68.107
 www.javlibrary.com = 172.67.206.15
-javlib.com = 162.159.44.82
-ijavtorrent.com = 162.159.44.82
-images.ijavtorrent.com = 162.159.44.82
+javlib.com = 172.64.155.216
+ijavtorrent.com = 172.64.155.216
+images.ijavtorrent.com = 172.64.155.216
 njavtv.com = 104.26.6.251
-nanojav.com = 162.159.44.82
-m.nanojav.com = 162.159.44.82
+nanojav.com = 172.64.155.216
+m.nanojav.com = 172.64.155.216
 xiutaku.com = 172.67.130.46
 op1.paipancon.com = 104.21.234.45
 sv3.paipancon.com = 104.21.234.45
 sv2.paipancon.com = 104.21.234.45
-fl.paipancon.com = 162.159.44.82
+fl.paipancon.com = 172.64.155.216
 paipancon.com = 104.21.234.45
 hotgirl.asia = 188.166.248.250
-mogura.my.id = 162.159.44.82
+mogura.my.id = 172.64.155.216
 video.twimg.com = 146.75.92.158
 # 93.184.215.217          video.twimg.com
 # 146.75.80.159            pbs.twimg.com
@@ -197,33 +197,33 @@ sexbjcam.com = 172.67.68.39
 u3c3.com = 104.21.14.198
 www.micmicidol.com = 104.21.48.132
 youravhost.net = 45.79.102.229
-ios.pipigou889.top = 162.159.44.82
-jjgirls.com = 162.159.44.82
+ios.pipigou889.top = 172.64.155.216
+jjgirls.com = 172.64.155.216
 www.eporner.com = 94.75.220.2
 static-sg-cdn.eporner.com = 51.79.229.79
-chiba-f.net = 162.159.44.82    #-> AV女优人物搜索引擎
+chiba-f.net = 172.64.155.216    #-> AV女优人物搜索引擎
 livedoor.blogimg.jp = 18.238.80.58    #-> 日系杂志的图床
 resize.blogsys.jp = 18.238.80.58    #-> 日系杂志的图床
 blog.livedoor.jp = 147.92.146.242 #-> 日系杂志的网页
-javdoe.to = 162.159.44.82
-javhd.today = 162.159.44.82
-pics.javhd.today = 162.159.44.82
-javhdz.today = 162.159.44.82
-pics.javhdz.today = 162.159.44.82
-danryoku.com = 162.159.44.82
-idol.gravureprincess.date = 162.159.44.82 #-> 日本写真站
-javtrailers.com = 162.159.44.82
-media.javtrailers.com = 162.159.44.82
-www.javdatabase.com = 162.159.44.82
-javseen.tv = 162.159.44.82
+javdoe.to = 172.64.155.216
+javhd.today = 172.64.155.216
+pics.javhd.today = 172.64.155.216
+javhdz.today = 172.64.155.216
+pics.javhdz.today = 172.64.155.216
+danryoku.com = 172.64.155.216
+idol.gravureprincess.date = 172.64.155.216 #-> 日本写真站
+javtrailers.com = 172.64.155.216
+media.javtrailers.com = 172.64.155.216
+www.javdatabase.com = 172.64.155.216
+javseen.tv = 172.64.155.216
 www.cospuri.com = 208.74.151.16
-jav.guru = 162.159.44.82
-javpics.com = 162.159.44.82
-javhd.pics = 162.159.44.82
-ugj.net = 162.159.44.82
-www.picnob.com = 162.159.44.82
-www.jav321.com = 162.159.44.82
-nsfwmag.com = 162.159.44.82
+jav.guru = 172.64.155.216
+javpics.com = 172.64.155.216
+javhd.pics = 172.64.155.216
+ugj.net = 172.64.155.216
+www.picnob.com = 172.64.155.216
+www.jav321.com = 172.64.155.216
+nsfwmag.com = 172.64.155.216
 ero-video.net = 69.36.160.170
 cdnmedia.ero-video.net = 23.237.196.42
 beeg.com = 104.19.123.145
@@ -232,36 +232,36 @@ www.hitprn.com = 104.19.123.145
 ddownr.com = 104.19.123.145 #-> 油管下载
 www5.javmost.com = 104.19.123.145
 vjav.com = 109.206.162.45
-sextb.xyz = 162.159.44.82
-hjd2048.com = 162.159.44.82
-jav-angel.net = 162.159.44.82
-rou.video = 162.159.44.82
+sextb.xyz = 172.64.155.216
+hjd2048.com = 172.64.155.216
+jav-angel.net = 172.64.155.216
+rou.video = 172.64.155.216
 www.porn-hub.website = 104.16.99.36
 www-pornhub.mrst.one = 104.16.174.108
 www.porn-hub.online = 104.16.236.208
-www.pornhat.com = 162.159.44.82
+www.pornhat.com = 172.64.155.216
 static.pornhat.com = 185.240.28.22
-www.pussyspace.com = 162.159.44.82
-www.redgifs.com = 162.159.44.82
-api.redgifs.com = 162.159.44.82
+www.pussyspace.com = 172.64.155.216
+www.redgifs.com = 172.64.155.216
+api.redgifs.com = 172.64.155.216
 media.redgifs.com = 156.146.53.32
 userpic.redgifs.com = 156.146.53.32
-thotporn.tv = 162.159.44.82
+thotporn.tv = 172.64.155.216
 thepiratebay.org = 162.159.136.6
 zh.xhamster.com = 88.208.29.180
-missav123.com = 162.159.44.82
+missav123.com = 172.64.155.216
 tistory1.daumcdn.net = 121.53.202.238 #-> 韩国论坛服务
 blog.kakaocdn.net = 110.76.142.63 #-> 韩国论坛服务
 cdn.gravurehunter.com = 156.146.53.33 #-> www.jperotica.com 写真网站
 zzalzzang.tistory.com = 121.53.204.130 #-> 韩国论坛 优选Ip明显加速
-fapix.porn = 162.159.44.82
-javstore.net = 162.159.44.82
-img.javstore.net = 162.159.44.82
-tktube.com = 162.159.44.82
-javopen.co = 162.159.44.82
-javgiga.com = 162.159.44.82
-javdoe.sh = 162.159.44.82
-www.javdoe.sh = 162.159.44.82
+fapix.porn = 172.64.155.216
+javstore.net = 172.64.155.216
+img.javstore.net = 172.64.155.216
+tktube.com = 172.64.155.216
+javopen.co = 172.64.155.216
+javgiga.com = 172.64.155.216
+javdoe.sh = 172.64.155.216
+www.javdoe.sh = 172.64.155.216
 
 # Nsfw End
 
@@ -287,36 +287,36 @@ blogthumbnail.fc2.com = 156.146.53.33
 # nikkanerog.com  End
 
 # pornhat.com系列网站 Start
-ok.xxx = 162.159.44.82
+ok.xxx = 172.64.155.216
 static.ok.xxx = 185.240.28.22
-pornstars.tube = 162.159.44.82
+pornstars.tube = 172.64.155.216
 static.pornstars.tube = 185.240.28.22
-hello.porn = 162.159.44.82
+hello.porn = 172.64.155.216
 static.hello.porn = 185.240.28.22
 pics-storage-1.pornhat.com = 185.75.76.146
 # pornhat.com系列网站 End
 
 # spankbang.com Start
 # 104.19.136.100          spankbang.com
-spankbang.com = 162.159.44.82
-jp.spankbang.com = 162.159.44.82
-fr.spankbang.com = 162.159.44.82
+spankbang.com = 172.64.155.216
+jp.spankbang.com = 172.64.155.216
+fr.spankbang.com = 172.64.155.216
 # spankbang.com End
 
 #Supjav Start
-supjav.com = 162.159.44.82
-img.supjav.com = 162.159.44.82
-lk1.supremejav.com = 162.159.44.82
+supjav.com = 172.64.155.216
+img.supjav.com = 172.64.155.216
+lk1.supremejav.com = 172.64.155.216
 #TV线路 fst线路 st线路 ds线路 sw线路 vh线路 TV线路
-emturbovid.com = 162.159.44.82
-fc2stream.tv = 162.159.44.82
-streamtape.com = 162.159.44.82
-doods.pro = 162.159.44.82
-streamwish.to = 162.159.44.82
-streamwish.com = 162.159.44.82
-vembed.net = 162.159.44.82
-vidhidepro.com = 162.159.44.82
-turboviplay.com = 162.159.44.82
+emturbovid.com = 172.64.155.216
+fc2stream.tv = 172.64.155.216
+streamtape.com = 172.64.155.216
+doods.pro = 172.64.155.216
+streamwish.to = 172.64.155.216
+streamwish.com = 172.64.155.216
+vembed.net = 172.64.155.216
+vidhidepro.com = 172.64.155.216
+turboviplay.com = 172.64.155.216
 # Supjav End
 
 #avple Start
@@ -333,84 +333,84 @@ static-clst.avgle.com = 45.133.44.10
 # avgle End
 
 # cloudflare Start
-buondua.com = 162.159.44.82
-cdn.buondua.com = 162.159.44.82
-i0.buondua.com = 162.159.44.82
-limbopro.com = 162.159.44.82
-urlebird.com = 162.159.44.82
-ikanins.com = 162.159.44.82
-www.ikanins.com = 162.159.44.82
-img.erogazou.gallery = 162.159.44.82
-img2.erogazou.gallery = 162.159.44.82
-erogazou.gallery = 162.159.44.82
-bi-girl.net = 162.159.44.82
-erogazooo.club = 162.159.44.82
-erogirl.net = 162.159.44.82
-goddess247.com = 162.159.44.82
-hitxhot.com = 162.159.44.82
-hitxhot.org = 162.159.44.82
-www.hitxhot.org = 162.159.44.82
-ososedki.com = 162.159.44.82
-pics.avjiasu.com = 162.159.44.82
-avitter.net = 162.159.44.82
-gimy.ai = 162.159.44.82
-c0.jdbstatic.com = 162.159.44.82
-legs.a-hadaka.jp = 162.159.44.82
-a-hadaka.jp = 162.159.44.82
-onejav.com = 162.159.44.82
-javhd.today = 162.159.44.82
-javday.tv = 162.159.44.82
-hpjav.tv = 162.159.44.82
-taiav.com = 162.159.44.82
-happy.5ge.net = 162.159.44.82
-static.5ge.net = 162.159.44.82
-androsound.ru = 162.159.44.82
-www.abskoop.com = 162.159.44.82
-made.porn = 162.159.44.82
-mrcong.com = 162.159.44.82
-lux.mrcong.com = 162.159.44.82
-javtiful.com = 162.159.44.82
-www.24fa.com = 162.159.44.82
-netflav.com = 162.159.44.82
-# 162.159.44.82             netflav5.com
-www.croxy.red = 162.159.44.82
-#162.159.44.82             www.depvailon.com
-www.ecosia.org = 162.159.44.82
-prompthero.com = 162.159.44.82
-kissjav.com = 162.159.44.82
-javgg.net = 162.159.44.82
-images.javgg.net = 162.159.44.82
-www.croxyproxy.com = 162.159.44.82
-reprint-kh.com = 162.159.44.82
-javtree.com = 162.159.44.82
-7mmtv.sx = 162.159.44.82
-javmovs.com = 162.159.44.82
-www.perplexity.ai = 162.159.44.82
-javmulu.net = 162.159.44.82
-www.winkav.com = 162.159.44.82
-sexkbj.com = 162.159.44.82
-nudebird.biz = 162.159.44.82
-cosplaytele.com = 162.159.44.82
-x6o.com = 162.159.44.82
-www.boobpedia.com = 162.159.44.82
-www.jkforum.net = 162.159.44.82
-proxyway.com = 162.159.44.82
-cn-greasyfork.org = 162.159.44.82
+buondua.com = 172.64.155.216
+cdn.buondua.com = 172.64.155.216
+i0.buondua.com = 172.64.155.216
+limbopro.com = 172.64.155.216
+urlebird.com = 172.64.155.216
+ikanins.com = 172.64.155.216
+www.ikanins.com = 172.64.155.216
+img.erogazou.gallery = 172.64.155.216
+img2.erogazou.gallery = 172.64.155.216
+erogazou.gallery = 172.64.155.216
+bi-girl.net = 172.64.155.216
+erogazooo.club = 172.64.155.216
+erogirl.net = 172.64.155.216
+goddess247.com = 172.64.155.216
+hitxhot.com = 172.64.155.216
+hitxhot.org = 172.64.155.216
+www.hitxhot.org = 172.64.155.216
+ososedki.com = 172.64.155.216
+pics.avjiasu.com = 172.64.155.216
+avitter.net = 172.64.155.216
+gimy.ai = 172.64.155.216
+c0.jdbstatic.com = 172.64.155.216
+legs.a-hadaka.jp = 172.64.155.216
+a-hadaka.jp = 172.64.155.216
+onejav.com = 172.64.155.216
+javhd.today = 172.64.155.216
+javday.tv = 172.64.155.216
+hpjav.tv = 172.64.155.216
+taiav.com = 172.64.155.216
+happy.5ge.net = 172.64.155.216
+static.5ge.net = 172.64.155.216
+androsound.ru = 172.64.155.216
+www.abskoop.com = 172.64.155.216
+made.porn = 172.64.155.216
+mrcong.com = 172.64.155.216
+lux.mrcong.com = 172.64.155.216
+javtiful.com = 172.64.155.216
+www.24fa.com = 172.64.155.216
+netflav.com = 172.64.155.216
+# 172.64.155.216             netflav5.com
+www.croxy.red = 172.64.155.216
+#172.64.155.216             www.depvailon.com
+www.ecosia.org = 172.64.155.216
+prompthero.com = 172.64.155.216
+kissjav.com = 172.64.155.216
+javgg.net = 172.64.155.216
+images.javgg.net = 172.64.155.216
+www.croxyproxy.com = 172.64.155.216
+reprint-kh.com = 172.64.155.216
+javtree.com = 172.64.155.216
+7mmtv.sx = 172.64.155.216
+javmovs.com = 172.64.155.216
+www.perplexity.ai = 172.64.155.216
+javmulu.net = 172.64.155.216
+www.winkav.com = 172.64.155.216
+sexkbj.com = 172.64.155.216
+nudebird.biz = 172.64.155.216
+cosplaytele.com = 172.64.155.216
+x6o.com = 172.64.155.216
+www.boobpedia.com = 172.64.155.216
+www.jkforum.net = 172.64.155.216
+proxyway.com = 172.64.155.216
+cn-greasyfork.org = 172.64.155.216
 
 
 # cloudflare End
 
 # everia Start
-everia.club = 162.159.44.82
+everia.club = 172.64.155.216
 # 104.21.74.36               everia.club
-takobox.top = 162.159.44.82
-hitsuji.my.id = 162.159.44.82
-quenbox.top = 162.159.44.82
-kumabox.top = 162.159.44.82
-yunabox.top = 162.159.44.82
-nekobox.top = 162.159.44.82
-nezumi.my.id = 162.159.44.82
-imgyagi.top = 162.159.44.82
+takobox.top = 172.64.155.216
+hitsuji.my.id = 172.64.155.216
+quenbox.top = 172.64.155.216
+kumabox.top = 172.64.155.216
+yunabox.top = 172.64.155.216
+nekobox.top = 172.64.155.216
+nezumi.my.id = 172.64.155.216
+imgyagi.top = 172.64.155.216
 
 # everia End
 
@@ -435,9 +435,9 @@ priv.au = 69.197.130.148
 www.genmirror.com = 104.21.234.81
 www.genmirror.com = 104.21.234.80
 www.newproxies.net = 198.252.102.186            #-> 在线代理列表
-www.newproxylist.net = 162.159.44.82          #-> 在线代理列表
+www.newproxylist.net = 172.64.155.216          #-> 在线代理列表
 hidefrom.com = 192.3.86.131                  #-> 在线代理列表
-www.proxy-site.net = 162.159.44.82            #-> 在线代理列表
+www.proxy-site.net = 172.64.155.216            #-> 在线代理列表
 wecanunblock.com = 192.3.86.131
 www.wecanunblock.com = 192.3.86.131
 quickbypass.com = 192.3.86.131
