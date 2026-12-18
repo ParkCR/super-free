@@ -110,6 +110,7 @@ upos-sz-upcdnbd??.bilivideo.com = server:180.76.76.76 // BiliBili upos视频服�
 *.jrants.com = server:https://cloudflare-dns.com/dns-query // jrants图集
 *.eporner.com = server:https://cloudflare-dns.com/dns-query // eporner
 *.oppaisan.com = server:https://cloudflare-dns.com/dns-query // oppaisan
+*.www.xxxfollow.com = server:https://cloudflare-dns.com/dns-query // xxxfollow
 
 # === 统计信息开始 ===
 # 最后更新时间(北京时间): 2025-12-18 11:48:13
@@ -262,7 +263,7 @@ javopen.co = 172.64.155.216
 javgiga.com = 172.64.155.216
 javdoe.sh = 172.64.155.216
 www.javdoe.sh = 172.64.155.216
-www.xxxfollow.com = 104.18.25.57
+# www.xxxfollow.com = 104.18.25.57
 # Nsfw End
 
 # nikkanerog.com  Start
