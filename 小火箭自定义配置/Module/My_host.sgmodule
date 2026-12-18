@@ -1,6 +1,6 @@
 #!url=https://raw.githubusercontent.com/ParkCR/super-free/main/%E5%B0%8F%E7%81%AB%E7%AE%AD%E8%87%AA%E5%AE%9A%E4%B9%89%E9%85%8D%E7%BD%AE/Module/My_host.sgmodule
 #!name=My_host
-#!desc=最后更新时间 2026-8-27 
+#!desc=最后更新时间 2026-12-18 
 #!author=ParkCR
 
 
@@ -112,8 +112,8 @@ upos-sz-upcdnbd??.bilivideo.com = server:180.76.76.76 // BiliBili upos视频服�
 *.oppaisan.com = server:https://cloudflare-dns.com/dns-query // oppaisan
 
 # === 统计信息开始 ===
-# 最后更新时间(北京时间): 2025-08-25 20:15:13
-# 总条目数: 334
+# 最后更新时间(北京时间): 2025-12-18 11:48:13
+# 总条目数: 335
 # 本次变动: 首次统计
 # === 统计信息结束 ===
 
@@ -262,7 +262,7 @@ javopen.co = 172.64.155.216
 javgiga.com = 172.64.155.216
 javdoe.sh = 172.64.155.216
 www.javdoe.sh = 172.64.155.216
-
+www.xxxfollow.com = 104.18.25.57
 # Nsfw End
 
 # nikkanerog.com  Start
